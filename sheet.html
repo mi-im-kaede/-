@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>時間の使い方見直しシート｜わたし時間</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#F8F5EF; --ink:#333; --sage:#567660; --sand:#E8D8C4; --muted:#5e584f; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #e7e1d8;
+      color: var(--ink);
+      font-family: "Noto Sans JP", sans-serif;
+      line-height: 1.7;
+    }
+    .toolbar {
+      width: min(820px, calc(100% - 32px));
+      margin: 20px auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+    a, button {
+      font-family: inherit;
+      background: var(--sage);
+      color: white;
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 16px;
+      text-decoration: none;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .sheet {
+      width: min(820px, calc(100% - 32px));
+      margin: 0 auto 40px;
+      background: var(--bg);
+      border-radius: 18px;
+      padding: 42px 40px 48px;
+      box-shadow: 0 16px 40px rgba(60,50,40,.08);
+    }
+    .brand { color: var(--sage); font-weight: 700; letter-spacing: .12em; font-size: .8rem; }
+    h1 { font-size: 1.8rem; line-height: 1.45; margin: 8px 0; }
+    p { margin: 0 0 8px; }
+    .muted { color: var(--muted); }
+    .q {
+      margin-top: 22px;
+      background: white;
+      border-radius: 16px;
+      padding: 16px 18px 18px;
+    }
+    .q strong { display: block; margin-bottom: 8px; }
+    .line {
+      border-bottom: 1px solid rgba(51,51,51,.25);
+      height: 36px;
+    }
+    ol { margin: 12px 0 0; padding-left: 1.2em; color: var(--muted); }
+    @media print {
+      body { background: white; }
+      .toolbar { display: none; }
+      .sheet { box-shadow: none; width: auto; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">LPへ戻る</a>
+    <button type="button" onclick="window.print()">このシートを印刷する</button>
+  </div>
+  <article class="sheet">
+    <p class="brand">わたし時間　登録特典</p>
+    <h1>時間の使い方見直しシート</h1>
+    <p class="muted">全部を書き切ろうとしなくて大丈夫です。今日の3つだけで、頭の中が少し軽くなります。</p>
+    <p class="muted">このシートは掲載用の見本です。公開時の特典内容に合わせて文言を確定してください。</p>
+
+    <section class="q">
+      <strong>1. 今日、絶対にやること</strong>
+      <p class="muted">ひとつだけ。これが終われば今日は前進です。</p>
+      <div class="line"></div>
+    </section>
+    <section class="q">
+      <strong>2. あとでよいこと</strong>
+      <p class="muted">今日やらなくても困らないものを、ここに逃がします。</p>
+      <div class="line"></div>
+      <div class="line"></div>
+    </section>
+    <section class="q">
+      <strong>3. 自分のために残す15分</strong>
+      <p class="muted">お茶、読書、何もしない。中身は小さくて大丈夫です。</p>
+      <div class="line"></div>
+    </section>
+
+    <ol>
+      <li>書いたら、アプリには「今日の3つ」だけ登録します。</li>
+      <li>夜に、できたことだけを見て終わります。</li>
+      <li>1週間後、自分の時間が何日あったかを振り返ります。</li>
+    </ol>
+  </article>
+</body>
+</html>
